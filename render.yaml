@@ -1,0 +1,8 @@
+# Optional: only needed if you deploy on Render through "New > Blueprint".
+services:
+  - type: web
+    name: quiz-system
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python quiz_system.py
